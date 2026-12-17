@@ -17,3 +17,4 @@ header_pages:
   - about.md
 timezone: Asia/Seoul
 permalink: /:year/:month/:day/:title/
+future: true
