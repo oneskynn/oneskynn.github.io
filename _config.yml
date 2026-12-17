@@ -1,0 +1,19 @@
+title: AI 빌더 성장 기록
+description: AI 빌더가 되기 위해 프로젝트를 진행하며 배운 것과 과정을 기록합니다.
+author: tess
+lang: ko
+url: "https://oneskynn.github.io"
+baseurl: ""
+theme: minima
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+github_username: oneskynn
+minima:
+  skin: classic
+  social_links:
+    - { platform: github, user_url: "https://github.com/oneskynn" }
+header_pages:
+  - about.md
+timezone: Asia/Seoul
+permalink: /:year/:month/:day/:title/
