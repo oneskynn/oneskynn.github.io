@@ -1,0 +1,11 @@
+<aside class="author-box">
+  <div class="avatar">{{ site.author.name | slice: 0 | upcase }}</div>
+  <div>
+    <strong>{{ site.author.name }}</strong>
+    <p>{{ site.author.bio }}</p>
+    <div class="author-links">
+      <a class="btn small" href="{{ '/about/' | relative_url }}">소개 보기</a>
+      <a class="btn small ghost" href="https://github.com/{{ site.author.github }}">GitHub</a>
+    </div>
+  </div>
+</aside>

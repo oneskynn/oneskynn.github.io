@@ -1,0 +1,11 @@
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="{{ '/' | relative_url }}"><span class="brand-dot"></span>{{ site.title }}</a>
+    <nav class="nav">
+      {%- for item in site.nav -%}
+      <a href="{{ item.url | relative_url }}">{{ item.title }}</a>
+      {%- endfor -%}
+      <button class="theme-toggle" type="button" aria-label="다크 모드 전환" onclick="toggleTheme()">◐</button>
+    </nav>
+  </div>
+</header>

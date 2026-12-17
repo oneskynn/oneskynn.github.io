@@ -1,0 +1,37 @@
+---
+layout: default
+---
+<section class="hero wrap">
+  <p class="eyebrow">AI PRODUCT BUILDER</p>
+  <h1>{{ site.tagline }}</h1>
+  <p class="lead">{{ site.description }}</p>
+  <div class="hero-actions">
+    <a class="btn" href="#case-studies">케이스 스터디 보기</a>
+    <a class="btn ghost" href="{{ '/about/' | relative_url }}">소개</a>
+  </div>
+  <ul class="strengths">
+    <li><strong>문제 정의</strong><span>내 생활의 불편을 검증 가능한 문제로 바꿉니다</span></li>
+    <li><strong>빠른 실행</strong><span>AI와 함께 하루 만에 동작하는 베타를 만듭니다</span></li>
+    <li><strong>판단 근거</strong><span>무엇을 만들고 버렸는지 이유를 기록합니다</span></li>
+  </ul>
+</section>
+
+{%- assign cases = site.posts | where_exp: "p", "p.categories contains '케이스 스터디'" -%}
+<section class="wrap section" id="case-studies">
+  <h2 class="section-title">케이스 스터디</h2>
+  <div class="grid">
+    {%- for post in cases -%}{% include post-card.html post=post %}{%- endfor -%}
+  </div>
+</section>
+
+<section class="wrap section" id="posts">
+  <h2 class="section-title">전체 글</h2>
+  <ul class="post-list">
+    {%- for post in site.posts -%}
+    <li>
+      <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+      <time>{{ post.date | date: "%Y.%m.%d" }}</time>
+    </li>
+    {%- endfor -%}
+  </ul>
+</section>

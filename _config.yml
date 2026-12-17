@@ -1,20 +1,27 @@
-title: AI 빌더 성장 기록
-description: AI 빌더가 되기 위해 프로젝트를 진행하며 배운 것과 과정을 기록합니다.
-author: tess
-lang: ko
+title: tess의 빌더 노트
+tagline: 문제를 정의하고, AI로 빠르게 만들어 검증합니다
+description: AI 프로덕트 빌더를 목표로 문제 정의부터 솔루션까지의 과정을 케이스 스터디로 기록합니다.
+author:
+  name: tess
+  bio: 내 생활의 불편에서 문제를 찾고, AI와 함께 빠르게 만들어 검증하는 AI 프로덕트 빌더 지망생입니다.
+  github: oneskynn
+lang: ko_KR
+locale: ko_KR
 url: "https://oneskynn.github.io"
 baseurl: ""
-theme: minima
+timezone: Asia/Seoul
+future: true
+permalink: /:year/:month/:day/:title/
+markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
 plugins:
   - jekyll-feed
   - jekyll-seo-tag
-github_username: oneskynn
-minima:
-  skin: classic
-  social_links:
-    - { platform: github, user_url: "https://github.com/oneskynn" }
-header_pages:
-  - about.md
-timezone: Asia/Seoul
-permalink: /:year/:month/:day/:title/
-future: true
+  - jekyll-sitemap
+nav:
+  - { title: 케이스 스터디, url: "/#case-studies" }
+  - { title: 전체 글, url: "/#posts" }
+  - { title: 소개, url: "/about/" }
+exclude: [README.md]

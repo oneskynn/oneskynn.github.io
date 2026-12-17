@@ -1,0 +1,27 @@
+---
+layout: default
+---
+{%- assign words = content | strip_html | size -%}
+{%- assign mins = words | divided_by: 500 | plus: 1 -%}
+<article class="post">
+  <header class="post-header wrap narrow">
+    {%- if page.categories.size > 0 -%}<span class="badge">{{ page.categories | first }}</span>{%- endif -%}
+    <h1>{{ page.title }}</h1>
+    {%- if page.description -%}<p class="lead">{{ page.description }}</p>{%- endif -%}
+    <div class="meta">{{ site.author.name }} · {{ page.date | date: "%Y.%m.%d" }} · {{ mins }}분 읽기</div>
+  </header>
+  <div class="post-layout wrap">
+    <nav class="toc" id="toc" aria-label="목차"></nav>
+    <div class="content narrow" id="content">{{ content }}</div>
+  </div>
+  <footer class="wrap narrow">
+    {%- if page.tags.size > 0 -%}
+    <div class="tags">{%- for t in page.tags -%}<span>#{{ t }}</span>{%- endfor -%}</div>
+    {%- endif -%}
+    {%- include author.html -%}
+    <nav class="pager">
+      {%- if page.previous -%}<a href="{{ page.previous.url | relative_url }}"><small>이전 글</small>{{ page.previous.title }}</a>{%- else -%}<span></span>{%- endif -%}
+      {%- if page.next -%}<a class="next" href="{{ page.next.url | relative_url }}"><small>다음 글</small>{{ page.next.title }}</a>{%- endif -%}
+    </nav>
+  </footer>
+</article>
